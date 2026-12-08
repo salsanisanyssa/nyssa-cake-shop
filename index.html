@@ -368,10 +368,17 @@
       }
       closeAuthModal();
     }
-
-    function toggleAdminPanel() {
-      document.getElementById("adminPanel").classList.toggle("hidden");
+function toggleAdminPanel() {
+  const panel = document.getElementById("adminPanel");
+  if (panel.classList.contains("hidden")) {
+    const pass = prompt("Masukkan Password Admin:");
+    if (pass !== "nyssa123") {
+      alert("Password salah!");
+      return;
     }
+  }
+  panel.classList.toggle("hidden");
+}
 
     function addNewCake(e) {
       e.preventDefault();
