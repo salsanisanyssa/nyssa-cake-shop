@@ -162,6 +162,22 @@
         </div>
         <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
           <h3 class="font-bold text-lg text-[#2B1A12] mb-1.5">Hygienic Kitchen &amp; Packaging</h3>
+         <!-- CUSTOMER TRUST & QUALITY ASSURANCE -->
+  <section id="trust" class="py-12 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="bg-[#EFE3D8] rounded-3xl border border-[#DFCBB9] p-6 sm:p-10">
+      <div class="max-w-2xl mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#7A4936]">Customer Trust &amp; Standards</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#2B1A12] mt-1">Baked With Care You Can Trust</h2>
+        <p class="text-sm text-[#684E42] mt-2">Every cake and pastry from Nyssa Cake Shop follows strict quality, hygiene, and freshness standards.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5 mb-8">
+        <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
+          <h3 class="font-bold text-lg text-[#2B1A12] mb-1.5">Premium Ingredients</h3>
+          <p class="text-xs text-[#684E42] leading-relaxed">Made with real dairy butter, single-origin cocoa, and fresh seasonal fruit—no artificial preservatives.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
+          <h3 class="font-bold text-lg text-[#2B1A12] mb-1.5">Hygienic Kitchen &amp; Packaging</h3>
           <p class="text-xs text-[#684E42] leading-relaxed">Prepared in a sanitized kitchen and packed in sturdy boxes to arrive neat, fresh, and intact.</p>
         </div>
         <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
@@ -169,3 +185,139 @@
           <p class="text-xs text-[#684E42] leading-relaxed">Baked to order in small batches with transparent pricing and clear order confirmation before dispatch.</p>
         </div>
       </div>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="bg-white/90 p-4 rounded-2xl border border-[#E3D3C6]">
+          <p class="text-xs text-[#5A3F33] italic">"The chocolate cake was moist, rich, and not overly sweet. Packaging arrived right on time for our family dinner."</p>
+          <p class="text-xs font-bold text-[#2B1A12] mt-2">— Nadia Rahman, Verified Customer</p>
+        </div>
+        <div class="bg-white/90 p-4 rounded-2xl border border-[#E3D3C6]">
+          <p class="text-xs text-[#5A3F33] italic">"Ordered pastries and cupcakes for a small gathering. Every piece tasted freshly baked and super clean."</p>
+          <p class="text-xs font-bold text-[#2B1A12] mt-2">— Daniel Pratama, Verified Customer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSACTION LOG -->
+  <section id="transactions" class="py-8 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="bg-white rounded-3xl border border-[#E3D3C6] p-6 shadow-xs">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="text-2xl font-bold text-[#2B1A12]">Transaction &amp; Order Log</h2>
+          <p class="text-xs text-[#8B6756]">Completed checkout entries in this session (synced with WordPress / database when deployed)</p>
+        </div>
+        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#F7F1EC] text-[#5A3F33] border border-[#E3D3C6]">Checkout Ready</span>
+      </div>
+      <div id="orderHistory" class="text-sm text-[#5A3F33] space-y-2">
+        <p class="text-[#9B7E70]">No transactions recorded yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="about" class="mt-14 border-t border-[#E3D3C6] bg-[#EFE3D8] py-10 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#5A3F33]">
+      <div>
+        <p class="font-serif-display text-xl font-bold text-[#2B1A12]">Nyssa Cake Shop — Salsabila Khairun Nyssa</p>
+        <p class="text-xs mt-1">Short URL: <a href="https://s.id" target="_blank" rel="noopener noreferrer" class="underline font-semibold">s.id/salsabilakhairunnyssa</a> — WordPress &amp; Database Ready.</p>
+      </div>
+      <p class="text-xs">&copy; 2026 Nyssa Cake Shop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div id="authModal" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl relative">
+      <button onclick="closeAuthModal()" class="absolute top-5 right-5 text-[#8B6756] hover:text-[#2B1A12]">Close</button>
+      <h3 class="text-2xl font-bold text-[#2B1A12] mb-1">Account Login</h3>
+      <p class="text-xs text-[#8B6756] mb-6">Sign in with Admin or Customer role</p>
+
+      <form onsubmit="handleLogin(event)" autocomplete="off" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1 text-[#4A2D21]">Username or Email</label>
+          <input type="text" id="loginUser" autocomplete="off" required class="w-full px-4 py-2.5 rounded-xl border border-[#E5D5C5] focus:outline-none focus:border-[#7A4936]">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1 text-[#4A2D21]">Account Role</label>
+          <select id="loginRole" class="w-full px-4 py-2.5 rounded-xl border border-[#E5D5C5] bg-white focus:outline-none focus:border-[#7A4936]">
+            <option value="customer">Customer (Shop &amp; Checkout)</option>
+            <option value="admin">Admin (Manage Catalog &amp; Orders)</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-[#7A4936] text-white font-semibold hover:bg-[#5E3627] transition">
+          Sign In
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TRANSACTION / SHOPPING BAG DRAWER -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/40 backdrop-blur-xs flex justify-end">
+    <div class="bg-white w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-[#E3D3C6]">
+          <h3 class="text-2xl font-bold text-[#2B1A12]">Transaction Bag</h3>
+          <button onclick="toggleCart()" class="text-[#7C5E50] hover:text-[#2B1A12] text-sm">Close</button>
+        </div>
+        <div id="cartItems" class="mt-4 space-y-3 max-h-[50vh] overflow-y-auto"></div>
+      </div>
+
+      <div class="border-t border-[#E3D3C6] pt-4 space-y-3">
+        <input type="text" id="buyerName" placeholder="Customer Full Name" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
+        <select id="paymentMethod" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
+          <option value="Bank Transfer">Payment: Bank Transfer</option>
+          <option value="E-Wallet / QRIS">Payment: E-Wallet / QRIS</option>
+          <option value="Cash on Delivery">Payment: Cash on Delivery</option>
+        </select>
+        <div class="flex justify-between font-bold text-base text-[#2B1A12]">
+          <span>Total Amount</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button onclick="checkoutOrder()" class="w-full py-3 rounded-xl bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition">
+          Complete Transaction
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const cakes = [
+      { id: 1, name: "Chocolate Truffle Cake", category: "Whole Cakes", price: 25.00, img: "Chocolate Truffle Cake.jpeg", desc: "Rich dark chocolate ganache layered with velvety cocoa sponge." },
+      { id: 2, name: "Caramel Berry Layer Cake", category: "Whole Cakes", price: 21.00, img: "Caramel Berry Layer Cake.jpeg", desc: "Soft vanilla sponge with salted caramel cream and fresh berries." },
+      { id: 3, name: "Toasted Almond Croissant", category: "Pastries", price: 4.50, img: "Toasted Almond Croissant.jpeg", desc: "Flaky butter pastry filled with almond frangipane and toasted flakes." },
+      { id: 4, name: "Salted Caramel Cupcake Set", category: "Cupcakes", price: 12.50, img: "Salted Caramel Cupcake Set.jpeg", desc: "Box of 4 moist caramel cupcakes topped with sea salt buttercream." },
+      { id: 5, name: "Matcha Cream Mille Crepe", category: "Whole Cakes", price: 26.00, img: "Matcha Cream Mille Crepe.jpeg", desc: "Twenty delicate crepe layers with Uji matcha pastry cream." },
+      { id: 6, name: "Dark Cocoa Pastry Roll", category: "Pastries", price: 4.25, img: "Dark Cocoa Pastry Roll.jpeg", desc: "Swirled dark chocolate puff pastry dusted with cocoa powder." }
+    ];
+
+    let cart = [];
+    const formatPrice = (n) => "$" + Number(n).toFixed(2);
+
+    function renderCakes(filter = "All") {
+      const grid = document.getElementById("cakeGrid");
+      const list = filter === "All" ? cakes : cakes.filter(c => c.category === filter);
+      grid.innerHTML = list.map(c => `
+        <div class="bg-white rounded-3xl overflow-hidden border border-[#E3D3C6] card-hover flex flex-col justify-between">
+          <div>
+            <div class="h-52 overflow-hidden relative">
+              <img src="${c.img}" alt="${c.name}" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[11px] font-semibold text-[#4A2D21]">${c.category}</span>
+            </div>
+            <div class="p-5">
+              <h3 class="text-xl font-bold text-[#2B1A12]">${c.name}</h3>
+              <p class="text-xs text-[#684E42] mt-1.5 leading-relaxed">${c.desc}</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5 pt-2 flex items-center justify-between">
+            <span class="font-bold text-base text-[#7A4936]">${formatPrice(c.price)}</span>
+            <button onclick="addToCart(${c.id})" class="px-4 py-2 rounded-full bg-[#4A2D21] text-white text-xs font-semibold hover:bg-[#7A4936] transition">
+              Add to Bag
+            </button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function filterCakes(cat) {
+      document.querySelectorAll(".filter-btn").forEach(btn => {
