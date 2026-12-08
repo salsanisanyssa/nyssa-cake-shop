@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nyssa Cake Shop — Salsabila Khairun Nyssa</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://tailwindcss.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
   <style>
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
@@ -56,7 +56,7 @@
         </button>
 
         <button onclick="toggleCart()" class="relative p-2.5 rounded-full bg-[#7A4936] text-white hover:bg-[#5D3627] transition shadow-sm" aria-label="Order Bag">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg xmlns="http://w3.org" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
           </svg>
           <span id="cartCount" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[#2B1A12] text-white text-[11px] font-bold flex items-center justify-center">0</span>
@@ -79,7 +79,7 @@
           Handcrafted daily with cultured butter, fine dark chocolate, and fresh ingredients for celebrations, gifting, and everyday cravings.
         </p>
         <p class="text-xs text-[#7C5E50] mb-8">
-          Direct Link: <a href="https://s.id/salsabilakhairunnyssa" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-[#4A2D21] hover:text-[#7A4936]">https://s.id/salsabilakhairunnyssa</a>
+          Direct Link: <a href="https://s.id" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-[#4A2D21] hover:text-[#7A4936]">https://s.id</a>
         </p>
         <div class="flex flex-wrap gap-3">
           <a href="#catalog" class="px-7 py-3.5 rounded-full bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition shadow-sm">
@@ -93,11 +93,11 @@
 
       <div class="relative">
         <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-xl border-4 border-white">
-          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Signature Chocolate Ganache Cake" class="w-full h-full object-cover">
+          <img src="Chocolate Truffle Cake.jpeg" alt="Signature Chocolate Truffle Cake" class="w-full h-full object-cover">
         </div>
         <div class="absolute -bottom-4 -left-4 bg-white p-4 rounded-2xl shadow-md border border-[#E3D3C6] hidden sm:block">
           <p class="text-xs text-[#8B6756]">Signature Creation</p>
-          <p class="font-serif-display text-lg font-bold text-[#2B1A12]">Velvet Espresso Truffle Cake</p>
+          <p class="font-serif-display text-lg font-bold text-[#2B1A12]">Chocolate Truffle Cake</p>
         </div>
       </div>
     </div>
@@ -169,263 +169,3 @@
           <p class="text-xs text-[#684E42] leading-relaxed">Baked to order in small batches with transparent pricing and clear order confirmation before dispatch.</p>
         </div>
       </div>
-
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="bg-white/90 p-4 rounded-2xl border border-[#E3D3C6]">
-          <p class="text-xs text-[#5A3F33] italic">"The chocolate cake was moist, rich, and not overly sweet. Packaging arrived right on time for our family dinner."</p>
-          <p class="text-xs font-bold text-[#2B1A12] mt-2">— Nadia Rahman, Verified Customer</p>
-        </div>
-        <div class="bg-white/90 p-4 rounded-2xl border border-[#E3D3C6]">
-          <p class="text-xs text-[#5A3F33] italic">"Ordered pastries and cupcakes for a small gathering. Every piece tasted freshly baked and super clean."</p>
-          <p class="text-xs font-bold text-[#2B1A12] mt-2">— Daniel Pratama, Verified Customer</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TRANSACTION LOG -->
-  <section id="transactions" class="py-8 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="bg-white rounded-3xl border border-[#E3D3C6] p-6 shadow-xs">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-        <div>
-          <h2 class="text-2xl font-bold text-[#2B1A12]">Transaction &amp; Order Log</h2>
-          <p class="text-xs text-[#8B6756]">Completed checkout entries in this session (synced with WordPress / database when deployed)</p>
-        </div>
-        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#F7F1EC] text-[#5A3F33] border border-[#E3D3C6]">Checkout Ready</span>
-      </div>
-      <div id="orderHistory" class="text-sm text-[#5A3F33] space-y-2">
-        <p class="text-[#9B7E70]">No transactions recorded yet.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer id="about" class="mt-14 border-t border-[#E3D3C6] bg-[#EFE3D8] py-10 px-4 sm:px-6">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#5A3F33]">
-      <div>
-        <p class="font-serif-display text-xl font-bold text-[#2B1A12]">Nyssa Cake Shop — Salsabila Khairun Nyssa</p>
-        <p class="text-xs mt-1">Short URL: <a href="https://s.id/salsabilakhairunnyssa" target="_blank" rel="noopener noreferrer" class="underline font-semibold">s.id/salsabilakhairunnyssa</a> — WordPress &amp; Database Ready.</p>
-      </div>
-      <p class="text-xs">&copy; 2026 Nyssa Cake Shop. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <!-- LOGIN MODAL -->
-  <div id="authModal" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/50 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl relative">
-      <button onclick="closeAuthModal()" class="absolute top-5 right-5 text-[#8B6756] hover:text-[#2B1A12]">Close</button>
-      <h3 class="text-2xl font-bold text-[#2B1A12] mb-1">Account Login</h3>
-      <p class="text-xs text-[#8B6756] mb-6">Sign in with Admin or Customer role</p>
-
-      <form onsubmit="handleLogin(event)" class="space-y-4">
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-[#4A2D21]">Username or Email</label>
-          <input type="text" id="loginUser" value="salsabila_admin" required class="w-full px-4 py-2.5 rounded-xl border border-[#D4B8A4] text-sm">
-        </div>
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-[#4A2D21]">Account Role</label>
-          <select id="loginRole" class="w-full px-4 py-2.5 rounded-xl border border-[#D4B8A4] text-sm">
-            <option value="admin">Admin (Manage Catalog &amp; Orders)</option>
-            <option value="customer">Customer (Shop &amp; Checkout)</option>
-          </select>
-        </div>
-        <button type="submit" class="w-full py-3 rounded-xl bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition">
-          Sign In
-        </button>
-      </form>
-    </div>
-  </div>
-
-  <!-- TRANSACTION / SHOPPING BAG DRAWER -->
-  <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/40 backdrop-blur-xs flex justify-end">
-    <div class="bg-white w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl">
-      <div>
-        <div class="flex items-center justify-between pb-4 border-b border-[#E3D3C6]">
-          <h3 class="text-2xl font-bold text-[#2B1A12]">Transaction Bag</h3>
-          <button onclick="toggleCart()" class="text-[#7C5E50] hover:text-[#2B1A12] text-sm">Close</button>
-        </div>
-        <div id="cartItems" class="mt-4 space-y-3 max-h-[50vh] overflow-y-auto"></div>
-      </div>
-
-      <div class="border-t border-[#E3D3C6] pt-4 space-y-3">
-        <input type="text" id="buyerName" placeholder="Customer Full Name" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
-        <select id="paymentMethod" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
-          <option value="Bank Transfer">Payment: Bank Transfer</option>
-          <option value="E-Wallet / QRIS">Payment: E-Wallet / QRIS</option>
-          <option value="Cash on Delivery">Payment: Cash on Delivery</option>
-        </select>
-        <div class="flex justify-between font-bold text-base text-[#2B1A12]">
-          <span>Total Amount</span>
-          <span id="cartTotal">$0.00</span>
-        </div>
-        <button onclick="checkoutOrder()" class="w-full py-3 rounded-xl bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition">
-          Complete Transaction
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const cakes = [
-      { id: 1, name: "Velvet Espresso Truffle Cake", category: "Whole Cakes", price: 25.00, img: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80", desc: "Rich chocolate sponge layered with dark cocoa and espresso ganache." },
-      { id: 2, name: "Caramel Berry Layer Cake", category: "Whole Cakes", price: 23.00, img: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80", desc: "Vanilla sponge with whipped cream, fresh berries, and caramel glaze." },
-      { id: 3, name: "Toasted Almond Croissant", category: "Pastries", price: 4.50, img: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80", desc: "Crisp laminated butter pastry filled with roasted almond cream." },
-      { id: 4, name: "Salted Caramel Cupcake Set", category: "Cupcakes", price: 12.50, img: "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=600&q=80", desc: "Four cocoa cupcakes topped with silky caramel buttercream." },
-      { id: 5, name: "Matcha Cream Mille Crepe", category: "Whole Cakes", price: 26.00, img: "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=600&q=80", desc: "Delicate layered crepes with balanced green tea pastry cream." },
-      { id: 6, name: "Dark Cocoa Pastry Roll", category: "Pastries", price: 4.25, img: "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=600&q=80", desc: "Flaky golden pastry baked with rich dark chocolate chunks." }
-    ];
-
-    let cart = [];
-    const formatPrice = (n) => "$" + Number(n).toFixed(2);
-
-    function renderCakes(filter = "All") {
-      const grid = document.getElementById("cakeGrid");
-      const list = filter === "All" ? cakes : cakes.filter(c => c.category === filter);
-      grid.innerHTML = list.map(c => `
-        <div class="bg-white rounded-3xl overflow-hidden border border-[#E3D3C6] card-hover flex flex-col justify-between">
-          <div>
-            <div class="h-52 overflow-hidden relative">
-              <img src="${c.img}" alt="${c.name}" class="w-full h-full object-cover">
-              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-[11px] font-semibold text-[#4A2D21]">${c.category}</span>
-            </div>
-            <div class="p-5">
-              <h3 class="text-xl font-bold text-[#2B1A12]">${c.name}</h3>
-              <p class="text-xs text-[#684E42] mt-1.5 leading-relaxed">${c.desc}</p>
-            </div>
-          </div>
-          <div class="px-5 pb-5 pt-2 flex items-center justify-between">
-            <span class="font-bold text-base text-[#7A4936]">${formatPrice(c.price)}</span>
-            <button onclick="addToCart(${c.id})" class="px-4 py-2 rounded-full bg-[#4A2D21] text-white text-xs font-semibold hover:bg-[#7A4936] transition">
-              Add to Bag
-            </button>
-          </div>
-        </div>
-      `).join("");
-    }
-
-    function filterCakes(cat) {
-      document.querySelectorAll(".filter-btn").forEach(btn => {
-        btn.classList.remove("bg-[#7A4936]", "text-white");
-        btn.classList.add("bg-white", "text-[#4A2D21]", "border", "border-[#D8C3B3]");
-        if (btn.textContent === cat) {
-          btn.classList.add("bg-[#7A4936]", "text-white");
-          btn.classList.remove("bg-white", "text-[#4A2D21]", "border", "border-[#D8C3B3]");
-        }
-      });
-      renderCakes(cat);
-    }
-
-    function addToCart(id) {
-      const item = cakes.find(c => c.id === id);
-      const exist = cart.find(c => c.id === id);
-      if (exist) exist.qty++;
-      else cart.push({ ...item, qty: 1 });
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const count = cart.reduce((acc, i) => acc + i.qty, 0);
-      const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
-      document.getElementById("cartCount").textContent = count;
-      document.getElementById("cartTotal").textContent = formatPrice(total);
-      document.getElementById("cartItems").innerHTML = cart.length === 0
-        ? `<p class="text-sm text-[#9B7E70] text-center py-8">Your shopping bag is empty.</p>`
-        : cart.map(i => `
-          <div class="flex items-center justify-between bg-[#F7F1EC] p-3 rounded-xl border border-[#E3D3C6]">
-            <div>
-              <p class="font-semibold text-sm text-[#2B1A12]">${i.name}</p>
-              <p class="text-xs text-[#7C5E50]">${formatPrice(i.price)} x ${i.qty}</p>
-            </div>
-            <button onclick="removeItem(${i.id})" class="text-xs text-red-700 font-semibold">Remove</button>
-          </div>
-        `).join("");
-    }
-
-    function removeItem(id) {
-      cart = cart.filter(i => i.id !== id);
-      updateCartUI();
-    }
-
-    function toggleCart() {
-      document.getElementById("cartDrawer").classList.toggle("hidden");
-    }
-
-    function openAuthModal() { document.getElementById("authModal").classList.remove("hidden"); }
-    function closeAuthModal() { document.getElementById("authModal").classList.add("hidden"); }
-
-    function handleLogin(e) {
-      e.preventDefault();
-      const user = document.getElementById("loginUser").value;
-      const role = document.getElementById("loginRole").value;
-      document.getElementById("authBtn").textContent = `${user} (${role.toUpperCase()})`;
-      document.getElementById("buyerName").value = user;
-      if (role === "admin") {
-        document.getElementById("adminMenuBtn").classList.remove("hidden");
-        document.getElementById("adminPanel").classList.remove("hidden");
-      } else {
-        document.getElementById("adminMenuBtn").classList.add("hidden");
-        document.getElementById("adminPanel").classList.add("hidden");
-      }
-      closeAuthModal();
-    }
-function toggleAdminPanel() {
-  const panel = document.getElementById("adminPanel");
-  if (panel.classList.contains("hidden")) {
-    const pass = prompt("Masukkan Password Admin:");
-    if (pass !== "nyssa123") {
-      alert("Password salah!");
-      return;
-    }
-  }
-  panel.classList.toggle("hidden");
-}
-
-    function addNewCake(e) {
-      e.preventDefault();
-      const name = document.getElementById("newCakeName").value;
-      const category = document.getElementById("newCakeCat").value;
-      const price = parseFloat(document.getElementById("newCakePrice").value);
-      cakes.unshift({
-        id: Date.now(),
-        name,
-        category,
-        price,
-        img: "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=600&q=80",
-        desc: "Newly added item in Nyssa Cake Shop catalog."
-      });
-      renderCakes("All");
-      e.target.reset();
-      alert("Product added to Nyssa Cake Shop catalog.");
-    }
-
-    function checkoutOrder() {
-      if (cart.length === 0) return alert("Your shopping bag is empty.");
-      const buyer = document.getElementById("buyerName").value || "Guest";
-      const method = document.getElementById("paymentMethod").value;
-      const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
-      const summary = cart.map(i => `${i.name} (x${i.qty})`).join(", ");
-
-      const historyBox = document.getElementById("orderHistory");
-      if (historyBox.querySelector("p.text-[#9B7E70]")) {
-        historyBox.innerHTML = "";
-      }
-      historyBox.insertAdjacentHTML("afterbegin", `
-        <div class="p-3 rounded-xl bg-[#F7F1EC] border border-[#E3D3C6] flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-          <div>
-            <span class="font-semibold text-[#2B1A12]">${buyer}</span> — <span>${summary}</span>
-            <span class="text-xs text-[#7C5E50] block sm:inline sm:ml-2">[${method}]</span>
-          </div>
-          <span class="font-bold text-[#7A4936]">${formatPrice(total)}</span>
-        </div>
-      `);
-
-      alert(`Transaction completed for ${buyer} via ${method}.`);
-      cart = [];
-      updateCartUI();
-      toggleCart();
-    }
-
-    renderCakes();
-  </script>
-</body>
-</html>
