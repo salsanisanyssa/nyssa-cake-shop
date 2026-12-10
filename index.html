@@ -250,6 +250,7 @@
           <option value="">-- Select Payment Method --</option>
           <option value="QR">QR</option>
           <option value="Bank Transfer">Bank Transfer</option>
+          <option value="Cash on Delivery">Cash on Delivery</option>
         </select>
 
         <!-- Dynamic Payment Details Box -->
@@ -265,7 +266,13 @@
           <div id="detailBank" class="hidden space-y-1">
             <p class="font-semibold text-[#2B1A12]">Bank Transfer:</p>
             <p>Bank: <strong>Bank Mandiri</strong> — <strong>1490021405065</strong></p>
-            <p class="text-[11px] text-[#7C5E50]">Atas Nama: SALSABILA KHAIRUN NY</p>
+            <p class="text-[11px] text-[#7C5E50]">Account Holder: SALSABILA KHAIRUN NY</p>
+          </div>
+
+          <!-- Cash on Delivery View -->
+          <div id="detailCOD" class="hidden space-y-1">
+            <p class="font-semibold text-[#2B1A12]">Cash on Delivery:</p>
+            <p>Payment is made in cash upon receiving the order.</p>
           </div>
         </div>
 
@@ -370,9 +377,11 @@
       const box = document.getElementById("paymentDetailsBox");
       const qr = document.getElementById("detailQR");
       const bank = document.getElementById("detailBank");
+      const cod = document.getElementById("detailCOD");
 
       qr.classList.add("hidden");
       bank.classList.add("hidden");
+      cod.classList.add("hidden");
 
       if (!method) {
         box.classList.add("hidden");
@@ -382,6 +391,7 @@
       box.classList.remove("hidden");
       if (method === "QR") qr.classList.remove("hidden");
       else if (method === "Bank Transfer") bank.classList.remove("hidden");
+      else if (method === "Cash on Delivery") cod.classList.remove("hidden");
     }
 
     function openAuthModal() { document.getElementById("authModal").classList.remove("hidden"); }
@@ -392,9 +402,9 @@
       const user = document.getElementById("loginUser").value;
       const role = document.getElementById("loginRole").value;
       if (role === "admin") {
-        const pass = prompt("Masukkan Password Admin:");
+        const pass = prompt("Enter Admin Password:");
         if (pass !== "nyssa123") {
-          alert("Password Admin salah!");
+          alert("Incorrect Admin password!");
           return;
         }
         document.getElementById("adminMenuBtn").classList.remove("hidden");
@@ -411,9 +421,9 @@
     function toggleAdminPanel() {
       const panel = document.getElementById("adminPanel");
       if (panel.classList.contains("hidden")) {
-        const pass = prompt("Masukkan Password Admin:");
+        const pass = prompt("Enter Admin Password:");
         if (pass !== "nyssa123") {
-          alert("Password salah!");
+          alert("Incorrect password!");
           return;
         }
       }
