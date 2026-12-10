@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nyssa Cake Shop — Salsabila Khairun Nyssa</title>
-<script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://googleapis.com" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
@@ -56,7 +56,7 @@
         </button>
 
         <button onclick="toggleCart()" class="relative p-2.5 rounded-full bg-[#7A4936] text-white hover:bg-[#5D3627] transition shadow-sm" aria-label="Order Bag">
-          <svg xmlns="http://w3.org" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
           </svg>
           <span id="cartCount" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[#2B1A12] text-white text-[11px] font-bold flex items-center justify-center">0</span>
@@ -75,11 +75,8 @@
         <h1 class="text-4xl sm:text-6xl font-bold leading-[1.08] text-[#2B1A12] mb-5">
           Warm Cocoa &amp; <span class="italic text-[#7A4936]">Timeless Cakes.</span>
         </h1>
-        <p class="text-[#684E42] text-base sm:text-lg leading-relaxed mb-5 max-w-lg">
+        <p class="text-[#684E42] text-base sm:text-lg leading-relaxed mb-8 max-w-lg">
           Handcrafted daily with cultured butter, fine dark chocolate, and fresh ingredients for celebrations, gifting, and everyday cravings.
-        </p>
-        <p class="text-xs text-[#7C5E50] mb-8">
-          Direct Link: <a href="https://s.id" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-[#4A2D21] hover:text-[#7A4936]">https://s.id</a>
         </p>
         <div class="flex flex-wrap gap-3">
           <a href="#catalog" class="px-7 py-3.5 rounded-full bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition shadow-sm">
@@ -162,22 +159,6 @@
         </div>
         <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
           <h3 class="font-bold text-lg text-[#2B1A12] mb-1.5">Hygienic Kitchen &amp; Packaging</h3>
-         <!-- CUSTOMER TRUST & QUALITY ASSURANCE -->
-  <section id="trust" class="py-12 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="bg-[#EFE3D8] rounded-3xl border border-[#DFCBB9] p-6 sm:p-10">
-      <div class="max-w-2xl mb-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#7A4936]">Customer Trust &amp; Standards</span>
-        <h2 class="text-3xl sm:text-4xl font-bold text-[#2B1A12] mt-1">Baked With Care You Can Trust</h2>
-        <p class="text-sm text-[#684E42] mt-2">Every cake and pastry from Nyssa Cake Shop follows strict quality, hygiene, and freshness standards.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-5 mb-8">
-        <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
-          <h3 class="font-bold text-lg text-[#2B1A12] mb-1.5">Premium Ingredients</h3>
-          <p class="text-xs text-[#684E42] leading-relaxed">Made with real dairy butter, single-origin cocoa, and fresh seasonal fruit—no artificial preservatives.</p>
-        </div>
-        <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
-          <h3 class="font-bold text-lg text-[#2B1A12] mb-1.5">Hygienic Kitchen &amp; Packaging</h3>
           <p class="text-xs text-[#684E42] leading-relaxed">Prepared in a sanitized kitchen and packed in sturdy boxes to arrive neat, fresh, and intact.</p>
         </div>
         <div class="bg-white p-5 rounded-2xl border border-[#E3D3C6]">
@@ -205,7 +186,7 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
         <div>
           <h2 class="text-2xl font-bold text-[#2B1A12]">Transaction &amp; Order Log</h2>
-          <p class="text-xs text-[#8B6756]">Completed checkout entries in this session (synced with WordPress / database when deployed)</p>
+          <p class="text-xs text-[#8B6756]">Completed checkout entries in this session</p>
         </div>
         <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#F7F1EC] text-[#5A3F33] border border-[#E3D3C6]">Checkout Ready</span>
       </div>
@@ -220,7 +201,6 @@
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#5A3F33]">
       <div>
         <p class="font-serif-display text-xl font-bold text-[#2B1A12]">Nyssa Cake Shop — Salsabila Khairun Nyssa</p>
-        <p class="text-xs mt-1">Short URL: <a href="https://s.id" target="_blank" rel="noopener noreferrer" class="underline font-semibold">s.id/salsabilakhairunnyssa</a> — WordPress &amp; Database Ready.</p>
       </div>
       <p class="text-xs">&copy; 2026 Nyssa Cake Shop. All rights reserved.</p>
     </div>
@@ -254,23 +234,42 @@
 
   <!-- TRANSACTION / SHOPPING BAG DRAWER -->
   <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/40 backdrop-blur-xs flex justify-end">
-    <div class="bg-white w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl">
+    <div class="bg-white w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl overflow-y-auto">
       <div>
         <div class="flex items-center justify-between pb-4 border-b border-[#E3D3C6]">
           <h3 class="text-2xl font-bold text-[#2B1A12]">Transaction Bag</h3>
           <button onclick="toggleCart()" class="text-[#7C5E50] hover:text-[#2B1A12] text-sm">Close</button>
         </div>
-        <div id="cartItems" class="mt-4 space-y-3 max-h-[50vh] overflow-y-auto"></div>
+        <div id="cartItems" class="mt-4 space-y-3 max-h-[34vh] overflow-y-auto"></div>
       </div>
 
-      <div class="border-t border-[#E3D3C6] pt-4 space-y-3">
+      <div class="border-t border-[#E3D3C6] pt-4 space-y-3 mt-4">
         <input type="text" id="buyerName" placeholder="Customer Full Name" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
-        <select id="paymentMethod" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
-          <option value="Bank Transfer">Payment: Bank Transfer</option>
-          <option value="E-Wallet / QRIS">Payment: E-Wallet / QRIS</option>
-          <option value="Cash on Delivery">Payment: Cash on Delivery</option>
+
+        <select id="paymentMethod" onchange="updatePaymentDetails()" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm bg-white">
+          <option value="">-- Select Payment Method --</option>
+          <option value="QR">QR</option>
+          <option value="Bank Transfer">Bank Transfer</option>
         </select>
-        <div class="flex justify-between font-bold text-base text-[#2B1A12]">
+
+        <!-- Dynamic Payment Details Box -->
+        <div id="paymentDetailsBox" class="hidden p-3.5 rounded-2xl bg-[#F7F1EC] border border-[#E3D3C6] text-xs text-[#362219] space-y-2">
+          <!-- QR View -->
+          <div id="detailQR" class="hidden text-center space-y-2">
+            <p class="font-semibold text-[#2B1A12]">Scan QR to Pay:</p>
+            <img src="qris.png" alt="QR Nyssa Cake Shop" class="w-44 h-44 mx-auto object-contain rounded-xl bg-white p-2 border border-[#E3D3C6]">
+            <p class="text-[11px] text-[#7C5E50]">Nyssa Cake Shop</p>
+          </div>
+
+          <!-- Bank Transfer View (Ganti nomor rekening di bawah) -->
+          <div id="detailBank" class="hidden space-y-1">
+            <p class="font-semibold text-[#2B1A12]">Bank Transfer:</p>
+            <p>Bank: <strong>ISI_NAMA_BANK</strong> — <strong>ISI_NOMOR_REKENING</strong></p>
+            <p class="text-[11px] text-[#7C5E50]">Atas Nama: Salsabila Khairun Nyssa</p>
+          </div>
+        </div>
+
+        <div class="flex justify-between font-bold text-base text-[#2B1A12] pt-1">
           <span>Total Amount</span>
           <span id="cartTotal">$0.00</span>
         </div>
@@ -319,7 +318,7 @@
       `).join("");
     }
 
-  function filterCakes(cat) {
+    function filterCakes(cat) {
       document.querySelectorAll(".filter-btn").forEach(btn => {
         btn.classList.remove("bg-[#7A4936]", "text-white");
         btn.classList.add("bg-white", "text-[#4A2D21]", "border", "border-[#D8C3B3]");
@@ -364,6 +363,25 @@
 
     function toggleCart() {
       document.getElementById("cartDrawer").classList.toggle("hidden");
+    }
+
+    function updatePaymentDetails() {
+      const method = document.getElementById("paymentMethod").value;
+      const box = document.getElementById("paymentDetailsBox");
+      const qr = document.getElementById("detailQR");
+      const bank = document.getElementById("detailBank");
+
+      qr.classList.add("hidden");
+      bank.classList.add("hidden");
+
+      if (!method) {
+        box.classList.add("hidden");
+        return;
+      }
+
+      box.classList.remove("hidden");
+      if (method === "QR") qr.classList.remove("hidden");
+      else if (method === "Bank Transfer") bank.classList.remove("hidden");
     }
 
     function openAuthModal() { document.getElementById("authModal").classList.remove("hidden"); }
@@ -424,6 +442,8 @@
       if (cart.length === 0) return alert("Your shopping bag is empty.");
       const buyer = document.getElementById("buyerName").value || "Guest";
       const method = document.getElementById("paymentMethod").value;
+      if (!method) return alert("Please select a payment method first.");
+
       const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
       const summary = cart.map(i => `${i.name} (x${i.qty})`).join(", ");
 
@@ -443,10 +463,14 @@
 
       alert(`Transaction completed for ${buyer} via ${method}.`);
       cart = [];
+      document.getElementById("paymentMethod").value = "";
+      updatePaymentDetails();
       updateCartUI();
       toggleCart();
     }
-renderCakes();
+
+    renderCakes();
+    updateCartUI();
   </script>
 </body>
 </html>
