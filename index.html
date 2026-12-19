@@ -45,6 +45,7 @@
         <a href="#catalog" class="hover:text-[#7A4936] transition">Product Catalog</a>
         <a href="#trust" class="hover:text-[#7A4936] transition">Why Trust Us</a>
         <a href="#transactions" class="hover:text-[#7A4936] transition">Transactions</a>
+        <a href="#about" class="hover:text-[#7A4936] transition">Contact</a>
         <button id="adminMenuBtn" onclick="toggleAdminPanel()" class="hidden px-3 py-1 rounded-full bg-[#EAD8C9] text-[#4A2D21] font-semibold text-xs border border-[#CFAF97]">
           + Admin Panel
         </button>
@@ -70,7 +71,7 @@
     <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
       <div>
         <span class="inline-block px-3.5 py-1 rounded-full bg-[#EAD8C9] text-[#573425] text-xs font-semibold tracking-wider uppercase mb-4">
-          Small-Batch Artisan Bakery
+          Small-Batch Artisan Bakery &bull; Balikpapan
         </span>
         <h1 class="text-4xl sm:text-6xl font-bold leading-[1.08] text-[#2B1A12] mb-5">
           Warm Cocoa &amp; <span class="italic text-[#7A4936]">Timeless Cakes.</span>
@@ -82,9 +83,9 @@
           <a href="#catalog" class="px-7 py-3.5 rounded-full bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition shadow-sm">
             Shop Cake Catalog
           </a>
-          <button onclick="openAuthModal()" class="px-7 py-3.5 rounded-full bg-white text-[#362219] border border-[#D8C3B3] font-semibold text-sm hover:bg-[#F3E8DF] transition">
-            Admin / Customer Login
-          </button>
+          <a id="heroWaLink" href="https://wa.me/6281234567890?text=Halo%20Nyssa%20Cake%20Shop%2C%20saya%20ingin%20tanya%20katalog%20%26%20custom%20order." target="_blank" rel="noopener" class="px-7 py-3.5 rounded-full bg-white text-[#362219] border border-[#D8C3B3] font-semibold text-sm hover:bg-[#F3E8DF] transition">
+            Order via WhatsApp
+          </a>
         </div>
       </div>
 
@@ -105,7 +106,7 @@
     <div class="bg-white border-2 border-[#7A4936] rounded-3xl p-6 sm:p-8 shadow-md">
       <div class="flex items-center justify-between mb-5">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-[#7A4936]">Role Access: Admin</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#7A4936]">Role Access: Admin (Session Demo)</span>
           <h2 class="text-2xl font-bold text-[#2B1A12]">Add New Cake to Catalog</h2>
         </div>
         <button onclick="toggleAdminPanel()" class="text-sm text-[#7C5E50] hover:text-[#2B1A12]">Close</button>
@@ -186,32 +187,83 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
         <div>
           <h2 class="text-2xl font-bold text-[#2B1A12]">Transaction &amp; Order Log</h2>
-          <p class="text-xs text-[#8B6756]">Completed checkout entries in this session</p>
+          <p class="text-xs text-[#8B6756]">Completed checkout entries in this session (send summary to WhatsApp to confirm)</p>
         </div>
         <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#F7F1EC] text-[#5A3F33] border border-[#E3D3C6]">Checkout Ready</span>
       </div>
-      <div id="orderHistory" class="text-sm text-[#5A3F33] space-y-2">
+      <div id="orderHistory" class="text-sm text-[#5A3F33] space-y-2.5">
         <p class="text-[#9B7E70]">No transactions recorded yet.</p>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer id="about" class="mt-14 border-t border-[#E3D3C6] bg-[#EFE3D8] py-10 px-4 sm:px-6">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#5A3F33]">
-      <div>
-        <p class="font-serif-display text-xl font-bold text-[#2B1A12]">Nyssa Cake Shop — Salsabila Khairun Nyssa</p>
+  <footer id="about" class="mt-14 border-t border-[#E3D3C6] bg-[#EFE3D8] py-12 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm text-[#5A3F33]">
+      <div class="lg:col-span-2">
+        <p class="font-serif-display text-2xl font-bold text-[#2B1A12]">Nyssa Cake Shop</p>
+        <p class="text-xs text-[#684E42] mt-1">Founded by Salsabila Khairun Nyssa. Small-batch cakes, pastries, and custom celebration orders.</p>
+        <div class="flex flex-wrap gap-2 mt-4">
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-[#4A2D21] text-white text-xs font-semibold hover:bg-[#7A4936] transition">
+            WhatsApp Seller
+          </a>
+          <button onclick="openPolicyModal()" class="px-4 py-2 rounded-full bg-white text-[#4A2D21] border border-[#D8C3B3] text-xs font-semibold hover:bg-[#F7F1EC] transition">
+            FAQ &amp; Store Policy
+          </button>
+        </div>
       </div>
-      <p class="text-xs">&copy; 2026 Nyssa Cake Shop. All rights reserved.</p>
+
+      <div>
+        <h3 class="font-bold text-[#2B1A12] text-xs uppercase tracking-wider mb-2.5">Hours &amp; Fulfillment</h3>
+        <p class="text-xs leading-relaxed">Daily: 08:00 – 21:00 WITA</p>
+        <p class="text-xs leading-relaxed mt-1">Pickup &amp; Courier Delivery: Balikpapan area (pre-order 24h for whole cakes).</p>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-[#2B1A12] text-xs uppercase tracking-wider mb-2.5">Navigation</h3>
+        <ul class="space-y-1.5 text-xs">
+          <li><a href="#catalog" class="hover:text-[#7A4936]">Product Catalog</a></li>
+          <li><a href="#trust" class="hover:text-[#7A4936]">Quality &amp; Reviews</a></li>
+          <li><a href="#transactions" class="hover:text-[#7A4936]">Order Log</a></li>
+          <li><button onclick="openAuthModal()" class="hover:text-[#7A4936]">Admin / Customer Login</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-[#DFCBB9] flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#684E42]">
+      <p>&copy; 2026 Nyssa Cake Shop. All rights reserved.</p>
+      <p>Static storefront demo — replace WhatsApp placeholder before live sales.</p>
     </div>
   </footer>
+
+  <!-- POLICY & FAQ MODAL -->
+  <div id="policyModal" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-7 shadow-2xl relative space-y-4">
+      <button onclick="closePolicyModal()" class="absolute top-5 right-5 text-[#8B6756] hover:text-[#2B1A12] text-sm">Close</button>
+      <h3 class="text-2xl font-bold text-[#2B1A12]">FAQ &amp; Store Policy</h3>
+      <div class="space-y-3 text-xs text-[#5A3F33] leading-relaxed">
+        <div>
+          <p class="font-bold text-[#2B1A12]">Allergens &amp; Storage</p>
+          <p>Products may contain wheat/gluten, dairy, eggs, nuts, or soy. Keep chilled (2–5&deg;C) and consume within 2–3 days.</p>
+        </div>
+        <div>
+          <p class="font-bold text-[#2B1A12]">Payment Confirmation</p>
+          <p>After clicking Complete Transaction, send the generated order summary via WhatsApp along with your transfer/QR proof.</p>
+        </div>
+        <div>
+          <p class="font-bold text-[#2B1A12]">Damaged / Wrong Item Policy</p>
+          <p>Report within 2 hours of arrival with unboxing photo/video for replacement or partial refund review.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- LOGIN MODAL -->
   <div id="authModal" class="fixed inset-0 z-50 hidden bg-[#2B1A12]/50 backdrop-blur-xs flex items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl relative">
       <button onclick="closeAuthModal()" class="absolute top-5 right-5 text-[#8B6756] hover:text-[#2B1A12]">Close</button>
       <h3 class="text-2xl font-bold text-[#2B1A12] mb-1">Account Login</h3>
-      <p class="text-xs text-[#8B6756] mb-6">Sign in with Admin or Customer role</p>
+      <p class="text-xs text-[#8B6756] mb-5">Demo session role switcher (no backend password storage)</p>
 
       <form onsubmit="handleLogin(event)" autocomplete="off" class="space-y-4">
         <div>
@@ -240,11 +292,19 @@
           <h3 class="text-2xl font-bold text-[#2B1A12]">Transaction Bag</h3>
           <button onclick="toggleCart()" class="text-[#7C5E50] hover:text-[#2B1A12] text-sm">Close</button>
         </div>
-        <div id="cartItems" class="mt-4 space-y-3 max-h-[34vh] overflow-y-auto"></div>
+        <div id="cartItems" class="mt-4 space-y-3 max-h-[30vh] overflow-y-auto"></div>
       </div>
 
-      <div class="border-t border-[#E3D3C6] pt-4 space-y-3 mt-4">
-        <input type="text" id="buyerName" placeholder="Customer Full Name" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
+      <div class="border-t border-[#E3D3C6] pt-4 space-y-2.5 mt-4">
+        <input type="text" id="buyerName" placeholder="Customer Full Name *" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <input type="tel" id="buyerPhone" placeholder="WhatsApp / Phone *" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
+          <select id="fulfillmentType" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm bg-white">
+            <option value="Delivery">Delivery</option>
+            <option value="Pickup">Self Pickup</option>
+          </select>
+        </div>
+        <input type="text" id="buyerAddress" placeholder="Address / Pickup Note & Cake Message" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm">
 
         <select id="paymentMethod" onchange="updatePaymentDetails()" class="w-full px-3.5 py-2 rounded-xl border border-[#D4B8A4] text-sm bg-white">
           <option value="">-- Select Payment Method --</option>
@@ -255,24 +315,24 @@
 
         <!-- Dynamic Payment Details Box -->
         <div id="paymentDetailsBox" class="hidden p-3.5 rounded-2xl bg-[#F7F1EC] border border-[#E3D3C6] text-xs text-[#362219] space-y-2">
-          <!-- QR View -->
           <div id="detailQR" class="hidden text-center space-y-2">
             <p class="font-semibold text-[#2B1A12]">Scan QR to Pay:</p>
             <img src="Qriss Nyssa Cake Shop.jpeg" alt="QR Nyssa Cake Shop" class="w-44 h-44 mx-auto object-contain rounded-xl bg-white p-2 border border-[#E3D3C6]">
             <p class="text-[11px] text-[#7C5E50]">Nyssa Cake Shop</p>
           </div>
 
-          <!-- Bank Transfer View -->
-          <div id="detailBank" class="hidden space-y-1">
+          <div id="detailBank" class="hidden space-y-1.5">
             <p class="font-semibold text-[#2B1A12]">Bank Transfer:</p>
-            <p>Bank: <strong>Bank Mandiri</strong> — <strong>1490021405065</strong></p>
+            <div class="flex items-center justify-between gap-2">
+              <p>Mandiri: <strong>1490021405065</strong></p>
+              <button type="button" onclick="copyText('1490021405065', 'Account number copied!')" class="px-2.5 py-1 rounded-lg bg-white border border-[#D8C3B3] text-[11px] font-semibold">Copy</button>
+            </div>
             <p class="text-[11px] text-[#7C5E50]">Account Holder: SALSABILA KHAIRUN NY</p>
           </div>
 
-          <!-- Cash on Delivery View -->
           <div id="detailCOD" class="hidden space-y-1">
             <p class="font-semibold text-[#2B1A12]">Cash on Delivery:</p>
-            <p>Payment is made in cash upon receiving the order.</p>
+            <p>Payment is made upon receiving the order. Confirm details via WhatsApp after checkout.</p>
           </div>
         </div>
 
@@ -288,6 +348,8 @@
   </div>
 
   <script>
+    const SELLER_WA = "6281234567890"; // Replace with active WhatsApp number
+
     const cakes = [
       { id: 1, name: "Chocolate Truffle Cake", category: "Whole Cakes", price: 25.00, img: "Chocolate Truffle Cake.jpeg", desc: "Rich dark chocolate ganache layered with velvety cocoa sponge." },
       { id: 2, name: "Caramel Berry Layer Cake", category: "Whole Cakes", price: 21.00, img: "Caramel Berry Layer Cake.jpeg", desc: "Soft vanilla sponge with salted caramel cream and fresh berries." },
@@ -345,6 +407,14 @@
       updateCartUI();
     }
 
+    function changeQty(id, delta) {
+      const item = cart.find(c => c.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(c => c.id !== id);
+      updateCartUI();
+    }
+
     function updateCartUI() {
       const count = cart.reduce((acc, i) => acc + i.qty, 0);
       const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
@@ -353,12 +423,17 @@
       document.getElementById("cartItems").innerHTML = cart.length === 0
         ? `<p class="text-sm text-[#9B7E70] text-center py-8">Your shopping bag is empty.</p>`
         : cart.map(i => `
-          <div class="flex items-center justify-between bg-[#F7F1EC] p-3 rounded-xl border border-[#E3D3C6]">
+          <div class="flex items-center justify-between gap-2 bg-[#F7F1EC] p-3 rounded-xl border border-[#E3D3C6]">
             <div>
               <p class="font-semibold text-sm text-[#2B1A12]">${i.name}</p>
-              <p class="text-xs text-[#7C5E50]">${formatPrice(i.price)} x ${i.qty}</p>
+              <p class="text-xs text-[#7C5E50]">${formatPrice(i.price)} each</p>
             </div>
-            <button onclick="removeItem(${i.id})" class="text-xs text-red-700 font-semibold">Remove</button>
+            <div class="flex items-center gap-1.5">
+              <button onclick="changeQty(${i.id}, -1)" class="w-6 h-6 rounded-md bg-white border border-[#D8C3B3] text-xs font-bold">-</button>
+              <span class="text-xs font-semibold w-5 text-center">${i.qty}</span>
+              <button onclick="changeQty(${i.id}, 1)" class="w-6 h-6 rounded-md bg-white border border-[#D8C3B3] text-xs font-bold">+</button>
+              <button onclick="removeItem(${i.id})" class="text-xs text-red-700 font-semibold ml-1">Remove</button>
+            </div>
           </div>
         `).join("");
     }
@@ -371,6 +446,9 @@
     function toggleCart() {
       document.getElementById("cartDrawer").classList.toggle("hidden");
     }
+
+    function openPolicyModal() { document.getElementById("policyModal").classList.remove("hidden"); }
+    function closePolicyModal() { document.getElementById("policyModal").classList.add("hidden"); }
 
     function updatePaymentDetails() {
       const method = document.getElementById("paymentMethod").value;
@@ -448,35 +526,66 @@
       alert("Product added to Nyssa Cake Shop catalog.");
     }
 
+    function copyText(text, msg = "Copied!") {
+      navigator.clipboard?.writeText(text).then(() => alert(msg)).catch(() => alert(text));
+    }
+
     function checkoutOrder() {
       if (cart.length === 0) return alert("Your shopping bag is empty.");
-      const buyer = document.getElementById("buyerName").value || "Guest";
+      const buyer = document.getElementById("buyerName").value.trim();
+      const phone = document.getElementById("buyerPhone").value.trim();
+      const fulfillment = document.getElementById("fulfillmentType").value;
+      const address = document.getElementById("buyerAddress").value.trim() || "-";
       const method = document.getElementById("paymentMethod").value;
+
+      if (!buyer) return alert("Please enter Customer Full Name.");
+      if (!phone) return alert("Please enter WhatsApp / Phone number.");
       if (!method) return alert("Please select a payment method first.");
 
       const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
       const summary = cart.map(i => `${i.name} (x${i.qty})`).join(", ");
 
+      const waText = [
+        "Halo Nyssa Cake Shop, saya ingin konfirmasi pesanan:",
+        `Nama: ${buyer}`,
+        `WA: ${phone}`,
+        `Metode Ambil: ${fulfillment}`,
+        `Alamat/Catatan: ${address}`,
+        `Item: ${summary}`,
+        `Pembayaran: ${method}`,
+        `Total: ${formatPrice(total)}`
+      ].join("\n");
+
+      const waUrl = `https://wa.me/${SELLER_WA}?text=${encodeURIComponent(waText)}`;
+      const entryId = "ord-" + Date.now();
+
       const historyBox = document.getElementById("orderHistory");
       if (historyBox.querySelector("p.text-[#9B7E70]")) {
         historyBox.innerHTML = "";
       }
+
       historyBox.insertAdjacentHTML("afterbegin", `
-        <div class="p-3 rounded-xl bg-[#F7F1EC] border border-[#E3D3C6] flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-          <div>
-            <span class="font-semibold text-[#2B1A12]">${buyer}</span> — <span>${summary}</span>
-            <span class="text-xs text-[#7C5E50] block sm:inline sm:ml-2">[${method}]</span>
+        <div class="p-3.5 rounded-xl bg-[#F7F1EC] border border-[#E3D3C6] flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="text-xs sm:text-sm">
+            <span class="font-semibold text-[#2B1A12]">${buyer}</span> (${phone}) — <span>${summary}</span>
+            <span class="text-xs text-[#7C5E50] block mt-0.5">[${fulfillment} &bull; ${method}] Note: ${address}</span>
           </div>
-          <span class="font-bold text-[#7A4936]">${formatPrice(total)}</span>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="font-bold text-[#7A4936] mr-1">${formatPrice(total)}</span>
+            <button data-summary="${encodeURIComponent(waText)}" onclick="copyText(decodeURIComponent(this.dataset.summary), 'Order summary copied!')" class="px-3 py-1.5 rounded-lg bg-white border border-[#D8C3B3] text-xs font-semibold text-[#4A2D21]">Copy</button>
+            <a href="${waUrl}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-[#4A2D21] text-white text-xs font-semibold hover:bg-[#7A4936] transition">Send WA</a>
+          </div>
         </div>
       `);
 
-      alert(`Transaction completed for ${buyer} via ${method}.`);
       cart = [];
+      document.getElementById("buyerPhone").value = "";
+      document.getElementById("buyerAddress").value = "";
       document.getElementById("paymentMethod").value = "";
       updatePaymentDetails();
       updateCartUI();
       toggleCart();
+      alert("Order logged! Use 'Send WA' in Transaction & Order Log to confirm with the seller.");
     }
 
     renderCakes();
