@@ -83,7 +83,7 @@
           <a href="#catalog" class="px-7 py-3.5 rounded-full bg-[#7A4936] text-white font-semibold text-sm hover:bg-[#5D3627] transition shadow-sm">
             Shop Cake Catalog
           </a>
-          <a id="heroWaLink" href="https://wa.me/6281234567890?text=Halo%20Nyssa%20Cake%20Shop%2C%20saya%20ingin%20tanya%20katalog%20%26%20custom%20order." target="_blank" rel="noopener" class="px-7 py-3.5 rounded-full bg-white text-[#362219] border border-[#D8C3B3] font-semibold text-sm hover:bg-[#F3E8DF] transition">
+          <a id="heroWaLink" href="https://wa.me/6282148832112?text=Halo%20Nyssa%20Cake%20Shop%2C%20saya%20ingin%20tanya%20katalog%20%26%20custom%20order." target="_blank" rel="noopener" class="px-7 py-3.5 rounded-full bg-white text-[#362219] border border-[#D8C3B3] font-semibold text-sm hover:bg-[#F3E8DF] transition">
             Order via WhatsApp
           </a>
         </div>
@@ -204,8 +204,8 @@
         <p class="font-serif-display text-2xl font-bold text-[#2B1A12]">Nyssa Cake Shop</p>
         <p class="text-xs text-[#684E42] mt-1">Founded by Salsabila Khairun Nyssa. Small-batch cakes, pastries, and custom celebration orders.</p>
         <div class="flex flex-wrap gap-2 mt-4">
-          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-[#4A2D21] text-white text-xs font-semibold hover:bg-[#7A4936] transition">
-            WhatsApp Seller
+          <a href="https://wa.me/6282148832112?text=Halo%20Nyssa%20Cake%20Shop%2C%20saya%20ingin%20bertanya%20mengenai%20pesanan." target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-[#4A2D21] text-white text-xs font-semibold hover:bg-[#7A4936] transition">
+            WhatsApp Seller (0821-4883-2112)
           </a>
           <button onclick="openPolicyModal()" class="px-4 py-2 rounded-full bg-white text-[#4A2D21] border border-[#D8C3B3] text-xs font-semibold hover:bg-[#F7F1EC] transition">
             FAQ &amp; Store Policy
@@ -232,7 +232,7 @@
 
     <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-[#DFCBB9] flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#684E42]">
       <p>&copy; 2026 Nyssa Cake Shop. All rights reserved.</p>
-      <p>Static storefront demo — replace WhatsApp placeholder before live sales.</p>
+      <p>WhatsApp: 0821-4883-2112 &bull; Balikpapan</p>
     </div>
   </footer>
 
@@ -348,7 +348,7 @@
   </div>
 
   <script>
-    const SELLER_WA = "6281234567890"; // Replace with active WhatsApp number
+    const SELLER_WA = "6282148832112";
 
     const cakes = [
       { id: 1, name: "Chocolate Truffle Cake", category: "Whole Cakes", price: 25.00, img: "Chocolate Truffle Cake.jpeg", desc: "Rich dark chocolate ganache layered with velvety cocoa sponge." },
@@ -557,7 +557,6 @@
       ].join("\n");
 
       const waUrl = `https://wa.me/${SELLER_WA}?text=${encodeURIComponent(waText)}`;
-      const entryId = "ord-" + Date.now();
 
       const historyBox = document.getElementById("orderHistory");
       if (historyBox.querySelector("p.text-[#9B7E70]")) {
